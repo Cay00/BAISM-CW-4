@@ -1,0 +1,13 @@
+
+<resources>
+    <string name="app_name">MobileSec Lab</string>
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="do_login">Log in</string>
+    <string name="tls_check">TLS Check</string>
+    <string name="encrypt">Encrypt Note</string>
+    <string name="result">Result</string>
+    <string name="base_url">Base URL</string>
+    <string name="save">Save</string>
+</resources>
